@@ -1,0 +1,16 @@
+{
+  "rows_in": 73000,
+  "date_cells_swapped_by_excel": 28643,
+  "duplicates_dropped": 0,
+  "nulls": 0,
+  "check_total_eq_price_x_units": 1.0,
+  "check_revenue_eq_net_of_discount": 1.0,
+  "check_store_maps_to_one_city": true,
+  "check_store_maps_to_one_region": true,
+  "product_ids": 998,
+  "product_id_is_stable_key": false,
+  "date_min": "2023-01-01",
+  "date_max": "2024-12-31",
+  "missing_days": 0,
+  "rows_out": 73000
+}

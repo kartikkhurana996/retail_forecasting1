@@ -1,0 +1,12 @@
+pandas>=2.1
+numpy
+scipy
+scikit-learn
+statsmodels
+lightgbm
+prophet
+plotly
+streamlit
+pyarrow
+openpyxl
+anthropic   # optional: only for the "Generate with Claude" button

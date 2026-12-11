@@ -1,0 +1,14 @@
+{
+  "best_model": "Holt (damped trend)",
+  "best_wape": 4.057510154057513,
+  "baseline_wape": 4.0833674866730485,
+  "improvement_vs_mean_pct": 0.6332355023133784,
+  "meaningful_gain": false,
+  "weeks_of_history": 104,
+  "cv_origins": [
+    65,
+    78,
+    91
+  ],
+  "cv_horizon_weeks": 13
+}

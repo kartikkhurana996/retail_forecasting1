@@ -1,0 +1,18 @@
+{
+  "k": 2,
+  "silhouette_by_k": {
+    "2": 0.1541196126769589,
+    "3": 0.12649112371391807,
+    "4": 0.13622213567881558,
+    "5": 0.1342486281081027,
+    "6": 0.1335925441094749
+  },
+  "best_silhouette": 0.1541196126769589,
+  "null_silhouette_p95": 0.1500859590491223,
+  "above_noise": true,
+  "meaningful_structure": false,
+  "cluster_sizes": {
+    "Growth leaders": 24,
+    "Watchlist": 16
+  }
+}
